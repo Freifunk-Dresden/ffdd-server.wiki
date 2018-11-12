@@ -1,6 +1,3 @@
-# Freifunk-Dresden Wiki
-
-
 * [Dokumentation](https://wiki.freifunk-dresden.de/index.php/Dokumentation)
   * [Netzwerk](https://wiki.freifunk-dresden.de/index.php/Freifunk_Netzwerk)
   * [Sicherheit](https://wiki.freifunk-dresden.de/index.php/Sicherheit)
