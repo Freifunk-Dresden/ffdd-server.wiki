@@ -10,5 +10,5 @@
 
 * [Technische Information](https://wiki.freifunk-dresden.de/index.php/Dokumentation#Technische_Information)
   * [Knoten Spezifikation](https://wiki.freifunk-dresden.de/index.php/Knoten_Spezifikation)
-    * [Firmware - Internes](https://wiki.freifunk-dresden.de/index.php/Firmware_Internes)
-    * [Server - Internes](https://wiki.freifunk-dresden.de/index.php/Server_Internes)
+  * [Firmware - Internes](https://wiki.freifunk-dresden.de/index.php/Firmware_Internes)
+  * [Server - Internes](https://wiki.freifunk-dresden.de/index.php/Server_Internes)
