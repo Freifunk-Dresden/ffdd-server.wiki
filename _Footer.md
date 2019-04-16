@@ -1,0 +1,1 @@
+Wiki-URL: https://wiki.freifunk-dresden.de/index.php/Dokumentation
